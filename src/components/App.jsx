@@ -33,6 +33,15 @@ const Gallery = () => {
       <div className="gallery">
         <img src={image.url} alt={image.id} />
 
+        <div className="container-dot">
+          {images.map((image, i) => (
+            <div
+              key={image.id}
+              className={index === i ? "dot-active" : "dot"}
+            ></div>
+          ))}
+        </div>
+
         <p>
           {index + 1} of {images.length}
         </p>
